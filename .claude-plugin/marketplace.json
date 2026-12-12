@@ -1,0 +1,14 @@
+{
+  "name": "habidu",
+  "owner": { "name": "Rynova Labs", "email": "support@habidu.com" },
+  "metadata": { "description": "Habidu, the AI day planner and coach, for Claude Code." },
+  "plugins": [
+    {
+      "name": "habidu",
+      "source": "./plugins/habidu",
+      "description": "Plan your day with Habidu from your AI assistant: tasks, inbox, routines, journal and your AI coach.",
+      "category": "productivity",
+      "homepage": "https://www.habidu.com/connect-claude/"
+    }
+  ]
+}

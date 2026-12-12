@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "habidu": { "type": "http", "url": "https://mcp.habidu.com/mcp" }
+  }
+}

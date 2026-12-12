@@ -1,0 +1,21 @@
+{
+  "name": "habidu",
+  "version": "1.1.0",
+  "description": "Plan your day with Habidu from your AI assistant: tasks, inbox, routines, journal and your AI coach.",
+  "author": {
+    "name": "Rynova Labs",
+    "email": "support@habidu.com",
+    "url": "https://www.habidu.com"
+  },
+  "homepage": "https://www.habidu.com/connect-claude/",
+  "repository": "https://github.com/Rynova-Labs/habidu-mcp",
+  "license": "MIT",
+  "keywords": [
+    "planner",
+    "tasks",
+    "routines",
+    "productivity",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.habidu.com/privacy.html"
+}

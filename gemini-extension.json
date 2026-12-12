@@ -1,0 +1,8 @@
+{
+  "name": "habidu",
+  "version": "1.1.0",
+  "description": "Plan your day with Habidu from your AI assistant: tasks, inbox, routines, journal and your AI coach.",
+  "mcpServers": {
+    "habidu": { "httpUrl": "https://mcp.habidu.com/mcp" }
+  }
+}
