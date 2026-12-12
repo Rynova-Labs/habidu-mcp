@@ -17,5 +17,7 @@
     "productivity",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://www.habidu.com/privacy.html"
+  "privacyPolicyUrl": "https://www.habidu.com/privacy.html",
+  "supportUrl": "https://www.habidu.com/contact.html",
+  "documentationUrl": "https://www.habidu.com/connect-claude/"
 }
